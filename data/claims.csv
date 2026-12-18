@@ -1,0 +1,101 @@
+claim_id,policy_type,claim_amount,incident_date,filed_date,documents,description
+CLM-1001,Home,1020000,2026-01-15,2026-01-29,claimform; Policy Copy; Ownership Proof; Damage Photos; repair quote; PAN,A water pipe burst in the kitchen wall and damaged the wooden cabinets and flooring.
+CLM-1002,Health,531000,2025-05-06,2025-06-03,Claim Form; Policy Copy; aadhar; Hospital Bills; discharge; rx; PAN Card,Fractured wrist after a fall at home; surgery and plaster were done as a day-care procedure.
+CLM-1003,Health,49000,2025-01-05,2025-01-12,Discharge Summary,"This is Priya Nair, policy POL-HM-559201. Admitted for chest pain; angiography was performed and the patient was observed for two days."
+CLM-1004,Motor,782000,2025-06-03,2025-10-11,Claim Form; Policy Copy,The accident happened last night on the highway and the front bumper is damaged.
+CLM-1005,Health,264000,2026-02-04,2026-02-21,form; policy,Hospitalised with dengue fever and treated for five days with IV fluids.
+CLM-1006,Travel,222000,2026-06-14,2026-07-14,Claim Form; Policy Copy; RC Copy; Driving Licence; estimate; PHOTO,My car was hit from behind at a traffic signal. The rear bumper and boot door are dented.
+CLM-1007,Motor,180000,2026-01-10,2026-01-19,claimform; POLICY DOC; RC Copy; license; Repair Estimate; Damage Photos,A two-wheeler skidded on a wet road and the front fork and headlamp were damaged.
+CLM-1008,Motor,147000,2025-08-17,2025-08-05,Claim Form; Policy Copy; vehicle registration; Driving Licence; Repair Estimate; Damage Photos,A tree branch fell on the car during heavy wind and cracked the windshield.
+CLM-1009,Health,512000,2025-04-27,2025-05-14,Claim Form; Policy Copy; aadhar; Hospital Bills; Discharge Summary; rx; PAN Card,Treated for a kidney stone with laser lithotripsy and discharged the next day.
+CLM-1010,Motor,175000,2025-08-03,2025-08-07,Claim Form; registration certificate,My car was hit from behind at a traffic signal. The rear bumper and boot door are dented.
+CLM-1011,Health,486000,2026-07-30,2026-07-31,Claim Form; policy; IDENTITY PROOF; Hospital Bills; discharge report; rx,Admitted for chest pain; angiography was performed and the patient was observed for two days.
+CLM-1012,Health,749000,2026-04-28,2026-05-25,Claim Form; Policy Copy,Admitted for chest pain; angiography was performed and the patient was observed for two days.
+CLM-1013,Home,255000,2026-03-03,2026-09-17,Claim Form; Policy Copy; property papers; Damage Photos; Repair Estimate,A short circuit caused a small fire in the living room; curtains and the sofa were burnt.
+CLM-1014,Health,671000,2026-05-28,2026-06-26,Policy Copy; ID Proof; Discharge Summary; Doctor Prescription; PAN Card,Fractured wrist after a fall at home; surgery and plaster were done as a day-care procedure.
+CLM-1015,Health,145000,2026-03-07,2026-03-21,CLAIMFORM; POLICY; ID Proof; Hospital Bills; DISCHARGE; PRESCRIPTION,Admitted for chest pain; angiography was performed and the patient was observed for two days.
+CLM-1016,Motor,316000,2025-04-23,2025-05-17,Policy Copy; Driving Licence; Repair Estimate; Damage Photos,A two-wheeler skidded on a wet road and the front fork and headlamp were damaged.
+CLM-1017,Health,681000,2026-03-19,2026-04-10,ID Proof; Hospital Bills; discharge report; Doctor Prescription,Admitted to the hospital with severe abdominal pain and underwent appendix surgery. Discharged after three days.
+CLM-1018,Health,660000,2026-07-24,2026-07-27,Claim Form; policy document; ID Proof; Hospital Bills; DISCHARGE REPORT; Doctor Prescription; PAN Card,Admitted for chest pain; angiography was performed and the patient was observed for two days.
+CLM-1019,Motor,96000,2025-11-13,2025-11-15,Policy Copy; RC Copy; Repair Estimate,"This is Priya Nair, policy POL-HM-559201. A two-wheeler skidded on a wet road and the front fork and headlamp were damaged."
+CLM-1020,Home,138000,2026-06-21,2026-06-25,,A water pipe burst in the kitchen wall and damaged the wooden cabinets and flooring.
+CLM-1021,Health,241000,2026-03-26,2026-04-03,form; Policy Copy; ID Proof; Hospital Bills; Discharge Summary; Doctor Prescription,Admitted for chest pain; angiography was performed and the patient was observed for two days.
+CLM-1022,Home,608000,2026-02-10,2026-02-22,form; policy; Damage Photos; pan,Flooding in the monsoon month of July entered the ground floor and ruined the furniture.
+CLM-1023,Motor,151000,2026-07-21,2026-08-11,claimform; Policy Copy; Driving Licence; Repair Estimate,A tree branch fell on the car during heavy wind and cracked the windshield.
+CLM-1024,Motor,351000,2026-02-22,2026-03-12,Claim Form; RC Copy; Driving Licence; damage pictures,"While parked outside the office, another vehicle scraped the left doors of my car."
+CLM-1025,Motor,80000,2026-02-09,2026-02-12,Claim Form; RC Copy; Repair Estimate,A two-wheeler skidded on a wet road and the front fork and headlamp were damaged.
+CLM-1026,Health,506000,2025-04-11,2025-04-16,form; Policy Copy; AADHAAR; Hospital Bills; Discharge Summary; rx; PAN Card,Admitted to the hospital with severe abdominal pain and underwent appendix surgery. Discharged after three days.
+CLM-1027,Motor,61000,2025-04-26,2025-04-30,Claim Form; Policy Copy; RC Copy; Driving Licence; repair quote; Damage Photos,"While parked outside the office, another vehicle scraped the left doors of my car."
+CLM-1028,Home,1097000,2026-04-11,2026-04-17,Claim Form; Damage Photos; Repair Estimate; PAN Card,A burglary took place while we were away; the main door lock was broken and jewellery is missing.
+CLM-1029,Health,421000,2025-07-20,2025-08-15,FORM; Policy Copy; Discharge Summary; rx,Admitted for chest pain; angiography was performed and the patient was observed for two days.
+CLM-1030,Home,377000,2026-01-22,2026-02-09,Claim Form; Policy Copy; Repair Estimate,A burglary took place while we were away; the main door lock was broken and jewellery is missing.
+CLM-1031,Motor,113000,2026-04-06,2026-04-14,Claim Form; policy document,"While parked outside the office, another vehicle scraped the left doors of my car."
+CLM-1032,Motor,364000,2025-04-03,2025-04-07,Claim Form; policy document; RC Copy; LICENSE; Repair Estimate; Damage Photos,The car collided with a stray cow on the highway; bonnet and radiator are damaged.
+CLM-1033,Health,165000,2026-02-22,2026-03-23,Claim Form; Policy Copy; ID Proof; Hospital Bills; discharge; Doctor Prescription,Admitted for chest pain; angiography was performed and the patient was observed for two days.
+CLM-1034,Motor,,2026-05-27,2026-06-13,claimform; Policy Copy; RC Copy; Driving Licence; ESTIMATE; Damage Photos,A tree branch fell on the car during heavy wind and cracked the windshield.
+CLM-1035,Health,52000,2025-11-04,2025-11-18,FORM; POLICY; aadhar; medical bills; Discharge Summary; Doctor Prescription,Treated for a kidney stone with laser lithotripsy and discharged the next day.
+CLM-1036,Motor,255000,2025-09-01,2025-09-24,policy document; license; Damage Photos,My car was hit from behind at a traffic signal. The rear bumper and boot door are dented.
+CLM-1037,Health,91000,2025-10-29,2025-11-15,Claim Form; POLICY; ID Proof; Discharge Summary,Treated for a kidney stone with laser lithotripsy and discharged the next day.
+CLM-1038,Home,1005000,2025-12-01,2025-12-21,Policy Copy; Ownership Proof; Repair Estimate; PAN Card,A short circuit caused a small fire in the living room; curtains and the sofa were burnt.
+CLM-1039,Health,108000,2025-10-06,2025-12-20,form; POLICY DOCUMENT; ID Proof; discharge; Doctor Prescription,I was admitted yesterday for fever and discharged today after observation.
+CLM-1040,Health,491000,2025-05-26,2025-06-18,Policy Copy; Hospital Bills; rx,Treated for a kidney stone with laser lithotripsy and discharged the next day.
+CLM-1041,Motor,198000,2026-03-13,2026-04-01,Claim Form; Policy Copy; RC Copy; Driving Licence; Repair Estimate,A tree branch fell on the car during heavy wind and cracked the windshield.
+CLM-1042,Home,800000,2026-08-15,2026-07-27,Claim Form; Policy Copy; sale deed; Damage Photos; GARAGE ESTIMATE; pan,A water pipe burst in the kitchen wall and damaged the wooden cabinets and flooring.
+CLM-1043,Health,293000,2025-01-23,2025-02-22,form; Hospital Bills; Discharge Summary; rx,Hospitalised with dengue fever and treated for five days with IV fluids.
+CLM-1044,Home,508000,2025-11-16,2025-11-27,Ownership Proof; Damage Photos; pan,A burglary took place while we were away; the main door lock was broken and jewellery is missing.
+CLM-1045,Home,257000,2026-05-25,2026-05-27,Claim Form; Policy Copy; Ownership Proof; Damage Photos; repair quote,Heavy rain caused the roof to leak and the bedroom ceiling plaster has fallen.
+CLM-1046,Home,473000,2025-07-06,2025-07-14,form; Policy Copy; Ownership Proof; Damage Photos; Repair Estimate,A short circuit caused a small fire in the living room; curtains and the sofa were burnt.
+CLM-1047,Health,51000,2026-01-04,2026-01-16,Claim Form; Policy Copy; ID Proof; Hospital Bills; Doctor Prescription,Admitted to the hospital with severe abdominal pain and underwent appendix surgery. Discharged after three days.
+CLM-1048,Motor,133000,2025-02-16,2025-03-06,Policy Copy; Driving Licence,"This is Priya Nair, policy POL-HM-559201. While parked outside the office, another vehicle scraped the left doors of my car."
+CLM-1049,Home,1131000,2025-09-30,2025-10-08,form; Ownership Proof; pan,A burglary took place while we were away; the main door lock was broken and jewellery is missing.
+CLM-1050,Motor,154000,2026-03-28,2026-04-15,FORM; Policy Copy; registration certificate; Driving Licence; repair quote; photo,A tree branch fell on the car during heavy wind and cracked the windshield.
+CLM-1051,Motor,231000,2025-02-23,2025-03-20,claimform; policy doc,The car collided with a stray cow on the highway; bonnet and radiator are damaged.
+CLM-1052,Home,341000,2026-02-18,2026-03-06,form; Policy Copy; Ownership Proof; Damage Photos; estimate,The compound wall collapsed after continuous rain and damaged the gate.
+CLM-1053,Home,345000,2025-10-20,2025-11-09,Claim Form; Ownership Proof; Damage Photos; Repair Estimate,A short circuit caused a small fire in the living room; curtains and the sofa were burnt.
+CLM-1054,Motor,232000,2025-12-31,2026-01-11,claimform; policy document; RC Copy; repair quote; Damage Photos,A tree branch fell on the car during heavy wind and cracked the windshield.
+CLM-1055,Health,224000,2026-06-02,2026-07-01,Claim Form; POLICY; ID; Hospital Bills; Discharge Summary; Doctor Prescription,Treated for a kidney stone with laser lithotripsy and discharged the next day.
+CLM-1056,Motor,194000,2026-05-26,2026-10-08,form; Policy Copy; RC Copy; dl; Repair Estimate; Damage Photos,My car was hit from behind at a traffic signal. The rear bumper and boot door are dented.
+CLM-1057,Home,1177000,2026-05-20,2026-06-12,Claim Form; Policy Copy; OWNERSHIP; Damage Photos; GARAGE ESTIMATE; pan,A water pipe burst in the kitchen wall and damaged the wooden cabinets and flooring.
+CLM-1058,Health,485000,2026-02-24,2026-03-10,Claim Form; aadhar; Discharge Summary; prescription,Admitted to the hospital with severe abdominal pain and underwent appendix surgery. Discharged after three days.
+CLM-1059,Health,207000,2025-03-07,2025-03-19,Claim Form; policy document; ID Proof; Hospital Bills; Discharge Summary,Fractured wrist after a fall at home; surgery and plaster were done as a day-care procedure.
+CLM-1060,Motor,50000,2026-03-20,2026-04-02,Claim Form; POLICY DOCUMENT; RC Copy; dl; Repair Estimate; photos,The car collided with a stray cow on the highway; bonnet and radiator are damaged.
+CLM-1061,Home,1196000,2026-05-28,2026-06-06,Claim Form; Policy Copy; Ownership Proof; Damage Photos; Repair Estimate; pan,Fire broke out during the Diwali week and burnt the wiring in two rooms.
+CLM-1062,Home,56000,2026-08-13,2026-09-08,Claim Form; policy; Ownership Proof; PHOTOS; Repair Estimate,A burglary took place while we were away; the main door lock was broken and jewellery is missing.
+CLM-1063,Motor,402000,2025-08-05,2025-08-09,form; Policy Copy; RC Copy; Driving Licence; ESTIMATE; Damage Photos,A tree branch fell on the car during heavy wind and cracked the windshield.
+CLM-1064,Health,43000,2026-08-21,2026-08-29,Claim Form; Policy Copy; ID Proof; Hospital Bills; DISCHARGE; Doctor Prescription,Fractured wrist after a fall at home; surgery and plaster were done as a day-care procedure.
+CLM-1065,Motor,379000,2025-05-05,2025-05-25,Claim Form; policy; REGISTRATION CERTIFICATE; Driving Licence; Repair Estimate; photo,The car collided with a stray cow on the highway; bonnet and radiator are damaged.
+CLM-1066,Health,306000,2025-05-02,2025-05-24,Claim Form; POLICY DOC; ID Proof; bills; DISCHARGE REPORT; Doctor Prescription,Hospitalised with dengue fever and treated for five days with IV fluids.
+CLM-1067,Health,175000,,2025-06-15,form; Policy Copy; IDENTITY PROOF; Hospital Bills; Discharge Summary; Doctor Prescription,Hospitalised with dengue fever and treated for five days with IV fluids.
+CLM-1068,Home,867000,2025-03-05,2025-03-19,policy; Ownership Proof; Damage Photos; Repair Estimate; pan,The compound wall collapsed after continuous rain and damaged the gate.
+CLM-1069,Motor,442000,2026-07-12,2026-07-29,Claim Form; policy doc; rc book; Driving Licence; ESTIMATE; photos,My car was hit from behind at a traffic signal. The rear bumper and boot door are dented.
+CLM-1070,Home,392000,2025-07-28,2025-08-03,claimform; POLICY DOCUMENT; Ownership Proof; Damage Photos; garage estimate,The compound wall collapsed after continuous rain and damaged the gate.
+CLM-1071,Motor,284000,2025-10-08,2025-11-06,Claim Form; policy document; RC Copy; Driving Licence; garage estimate; damage photo,A tree branch fell on the car during heavy wind and cracked the windshield.
+CLM-1072,Health,428000,2026-02-26,2026-02-28,Claim Form; Policy Copy; AADHAAR; medical bills; discharge report; rx,Admitted for chest pain; angiography was performed and the patient was observed for two days.
+CLM-1073,Home,133000,2025-02-02,2025-02-27,Claim Form; POLICY; ownership; Damage Photos; Repair Estimate,Contact Mr. Arun Prakash on 9876543210. Vehicle TN09AB1234. Heavy rain caused the roof to leak and the bedroom ceiling plaster has fallen.
+CLM-1074,Health,463000,2025-01-16,2025-02-10,claimform; Policy Copy,Admitted for chest pain; angiography was performed and the patient was observed for two days.
+CLM-1075,Motor,79000,2025-08-19,2025-08-22,Claim Form; Policy Copy; registration certificate; DRIVING LICENSE; Repair Estimate; Damage Photos,The car collided with a stray cow on the highway; bonnet and radiator are damaged.
+CLM-1076,Home,269000,2025-05-18,2025-06-01,Claim Form; Policy Copy; Ownership Proof,The compound wall collapsed after continuous rain and damaged the gate.
+CLM-1077,Motor,415000,2026-01-30,2026-02-23,Claim Form; Policy Copy; RC Copy; Driving Licence; Repair Estimate; Damage Photos,My car was hit from behind at a traffic signal. The rear bumper and boot door are dented.
+CLM-1078,Motor,182000,2025-01-12,2025-01-20,form; policy document; RC Copy; damage photo,My car was hit from behind at a traffic signal. The rear bumper and boot door are dented.
+CLM-1079,Health,202000,2026-06-24,2026-06-09,Claim Form; Policy Copy; aadhaar; Hospital Bills; discharge report; Doctor Prescription,Treated for a kidney stone with laser lithotripsy and discharged the next day.
+CLM-1080,Health,78000,2025-12-22,2026-01-15,Policy Copy; ID Proof; Hospital Bills; Doctor Prescription,Treated for a kidney stone with laser lithotripsy and discharged the next day.
+CLM-1081,Health,562000,2025-10-23,2025-11-12,claimform; Policy Copy; ID Proof; Hospital Bills; Discharge Summary; Doctor Prescription; PAN,Admitted to the hospital with severe abdominal pain and underwent appendix surgery. Discharged after three days.
+CLM-1082,Home,1184000,2026-06-27,2026-07-12,Claim Form; Policy Copy; Ownership Proof; Damage Photos; Repair Estimate; pan,A burglary took place while we were away; the main door lock was broken and jewellery is missing.
+CLM-1083,Motor,434000,2026-06-15,2026-06-28,CLAIMFORM; Policy Copy; RC Copy; Driving Licence; Repair Estimate; Damage Photos,The car collided with a stray cow on the highway; bonnet and radiator are damaged.
+CLM-1084,Health,211000,2025-01-09,2025-01-26,Claim Form; policy doc; ID Proof; hospital bill; Discharge Summary; Doctor Prescription,Fractured wrist after a fall at home; surgery and plaster were done as a day-care procedure.
+CLM-1085,Motor,143000,2025-03-18,2025-07-01,Claim Form; Policy Copy; RC Copy; Driving Licence; Repair Estimate; photo,The collision took place this morning and I am filing the claim immediately.
+CLM-1086,Motor,33000,2025-02-17,2025-03-18,form; registration certificate; Damage Photos,My car was hit from behind at a traffic signal. The rear bumper and boot door are dented.
+CLM-1087,Health,389000,2026-03-28,2026-04-02,claimform; Policy Copy; ID Proof; Hospital Bills; Discharge Summary; Doctor Prescription,Treated for a kidney stone with laser lithotripsy and discharged the next day.
+CLM-1088,Home,300000,2025-06-24,2025-07-09,Claim Form; POLICY; SALE DEED; Damage Photos; Repair Estimate,A water pipe burst in the kitchen wall and damaged the wooden cabinets and flooring.
+CLM-1089,Motor,416000,2026-05-09,2026-05-10,Claim Form; Policy Copy; RC Copy; Driving Licence; Repair Estimate; Damage Photos,The car collided with a stray cow on the highway; bonnet and radiator are damaged.
+CLM-1090,Home,394000,2026-02-13,2026-03-04,Claim Form; policy doc; Ownership Proof; Damage Photos,A short circuit caused a small fire in the living room; curtains and the sofa were burnt.
+CLM-1091,Home,605000,2026-03-13,2026-10-16,Claim Form; Policy Copy; Ownership Proof; damage photo; Repair Estimate; PAN Card,A short circuit caused a small fire in the living room; curtains and the sofa were burnt.
+CLM-1092,Motor,141000,2025-02-02,2025-02-03,Claim Form; Policy Copy; RC Copy; garage estimate; Damage Photos,My car was hit from behind at a traffic signal. The rear bumper and boot door are dented.
+CLM-1093,Home,38000,2025-01-01,2025-01-30,Claim Form; Policy Copy; Ownership Proof; photo; Repair Estimate,Heavy rain caused the roof to leak and the bedroom ceiling plaster has fallen.
+CLM-1094,Motor,392000,2026-07-04,2026-07-17,RC Copy,The car collided with a stray cow on the highway; bonnet and radiator are damaged.
+CLM-1095,Motor,362000,2025-08-30,2025-09-25,Claim Form; Policy Copy; RC Copy; Driving Licence; Repair Estimate; Damage Photos,A two-wheeler skidded on a wet road and the front fork and headlamp were damaged.
+CLM-1096,Health,729000,2025-09-05,2025-09-22,Claim Form; Policy Copy; AADHAR; Discharge Summary; PAN Card,Treated for a kidney stone with laser lithotripsy and discharged the next day.
+CLM-1097,Health,491000,2025-07-28,2025-08-11,claimform; Policy Copy; ID Proof; Hospital Bills; Discharge Summary; Doctor Prescription,Treated for a kidney stone with laser lithotripsy and discharged the next day.
+CLM-1098,Motor,318000,2026-02-15,2026-03-05,Claim Form; policy; RC Copy; Driving Licence; garage estimate; photo,A two-wheeler skidded on a wet road and the front fork and headlamp were damaged.
+CLM-1099,Health,244000,2025-07-20,2025-08-07,Claim Form; ID Proof,Admitted for chest pain; angiography was performed and the patient was observed for two days.
+CLM-1100,Health,311000,2025-05-22,2025-06-03,Claim Form; Policy Copy,Hospitalised with dengue fever and treated for five days with IV fluids.
