@@ -4,7 +4,7 @@ Mini-project AI-52 (T.I.M.E. Generative AI). Claims staff upload a claims CSV an
 
 > **The app never approves or rejects a claim.** It reports completeness and flags items for a human. Missing documents come from a rules table in code, never from AI judgement.
 
-**Live app:** _paste your Streamlit Community Cloud link here after deploying_
+**Live app:**https://insurance-claim-completeness-checker-fa5lh9ecfrc5mjcnyviqbh.streamlit.app/
 
 ## Problem and dataset
 
